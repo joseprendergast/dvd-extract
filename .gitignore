@@ -1,0 +1,21 @@
+# Extracted content
+*_Extracted/
+Screenshots/
+
+# DVD source files
+VIDEO_TS/
+AUDIO_TS/
+*.VOB
+*.IFO
+*.BUP
+
+# Personal content
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# OS files
+.DS_Store
+Thumbs.db
